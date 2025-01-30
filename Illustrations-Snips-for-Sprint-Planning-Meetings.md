@@ -1,6 +1,7 @@
-#Photos for Spring 1 visulaization: 
+# Photos for Spring 1 visulaization: 
 
-![PHOTO-2025-01-28-18-26-24](https://github.com/user-attachments/assets/4ec0582e-94c3-4c68-98e8-43665b8af534)
+![PHOTO-2025-01-28-18-26-24]
+(https://github.com/user-attachments/assets/4ec0582e-94c3-4c68-98e8-43665b8af534)
 ![PHOTO-2025-01-28-18-26-25](https://github.com/user-attachments/assets/b06f4bf1-615d-477f-a65e-41b03416eed7)
 ![PHOTO-2025-01-28-18-38-20](https://github.com/user-attachments/assets/7d01e7ba-8baf-4eae-b80b-eb3cbcfd6e4a)
 ![PHOTO-2025-01-28-18-39-22](https://github.com/user-attachments/assets/07c8d606-0f29-47fa-99c9-49f3c5648f83)
