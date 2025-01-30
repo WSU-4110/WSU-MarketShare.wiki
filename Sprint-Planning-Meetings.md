@@ -1,6 +1,7 @@
 
 # Sprint 1
 Attendes: All members
+
 Date: 1/28/2025
 
 * Created Mock ups for the web page (login/home/sell) --> Creditals, footers, ribbon, images, etc
