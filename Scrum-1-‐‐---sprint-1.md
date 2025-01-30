@@ -9,7 +9,7 @@ Home page:
 
 Sprint 1:
 
-MUse and Tausif:2, login page, student very system 
+Muse and Tausif:2, login page, student very system 
 Iffat: 2, Navigation menu, product thumbnail 
 Emad:2, sell page. upload photos 4
 Draven: 2, footer and filter
