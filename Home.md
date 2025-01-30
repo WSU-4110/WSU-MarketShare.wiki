@@ -1,4 +1,5 @@
 # Welcome to the WSU-MarketShare wiki!
+WSU-MarkeShare is a digital marketplace that allows WSU students to pormote goods and services. The goal of this wwebpage is to increase the netwokring scene on campus. 
 
 ***
 
