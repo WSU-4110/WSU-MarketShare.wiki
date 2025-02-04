@@ -1,4 +1,9 @@
 
+# Sprint HOW TO:
+1) What did you achieve prior to this meeting?
+2) What do you plan on achieving today or planning later on? 
+3) What conflicts are you facing?
+
 # Sprint 1
 Attendes: All members
 
