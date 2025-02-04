@@ -25,3 +25,24 @@ Date: 1/28/2025
 2) Iffat: 2 - Navigation menu & product thumbnail 
 3) Emad: 2 - sell page & upload photos 
 4) Draven: 2 -  footer & filter 
+
+# Sprint 2:
+Attendees: All members
+Date: 2/4/2025
+
+**Closed the following tickets**
+* FR-4 
+* NFR-4 
+* FR-7
+* FR-05
+
+
+**Weekend goals**
+* Iffat: Will complete the product thumbnail via GUI
+* Draven: Will complete the filter for the Home Page
+* Emad: Final touches on Sell Page
+* Musaab: Back end work for 2FA 
+* Tausif: Processing input from the verification page 
+* Team effort: Merging all sprint 1 features to the main branch
+
+
