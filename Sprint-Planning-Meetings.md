@@ -50,7 +50,7 @@ Date: 2/4/2025
 Attendees: All members
 
 Date: 2/13/2025
-* Iffat: Working on connecting Front Page to Sell Page for product card, and GUI. Finalizing. 
+* Iffat: Working on connecting Front Page to Sell Page for product card, and GUI. Finalizing all css properties and values to how the GUI should look as well as the nav bar. Iffat will also start on the report feature.
 * Draven: Tweaking the footer in html and css for the front page. Fixing the filter search bar in recognizing more diverse user input 
 * Emad: Tweaking html and css properties on sell page. Adding nav bar to listing/sell page. Connecting FrontPage to Sell Page for uploading product car and GUI.
 * Musaab: Implementing TOS feature and the fully functioning account sign in with new accounts
