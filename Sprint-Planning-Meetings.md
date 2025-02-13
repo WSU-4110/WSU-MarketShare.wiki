@@ -46,3 +46,16 @@ Date: 2/4/2025
 * Team effort: Merging all sprint 1 features to the main branch
 
 
+# Weekend Sprint:
+Attendees: All members
+
+Date: 2/28/2025
+* Iffat: Working on connecting Front Page to Sell Page for product card, and GUI. Finalizing. 
+* Draven: Tweaking the footer in html and css for the front page. Fixing the filter search bar in recognizing more diverse user input 
+* Emad: Tweaking html and css properties on sell page. Adding nav bar to listing/sell page. Connecting FrontPage to Sell Page for uploading product car and GUI.
+* Musaab: Implementing TOS feature and the fully functioning account sign in with new accounts
+* Tausif: Finishing up the 2FA. Initializing the foundation for the cart feature. 
+
+
+
+
