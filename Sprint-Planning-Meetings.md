@@ -56,6 +56,22 @@ Date: 2/13/2025
 * Musaab: Implementing TOS feature and the fully functioning account sign in with new accounts
 * Tausif: Finishing up the 2FA. Initializing the foundation for the cart feature. 
 
+Date: 2/23/2025
+
+Emad: 
+
+* Integrated the Sell Page and the Front page. 
+* Omitted the ProductThumbnail.css and distributed properties and value through FrontPage.html, ProductGUI.js, and GUICSS.css. 
+
+Iffat: 
+
+* Started on creating the report page in adding the proper form elements.
+* Helped Emad in debugging the FrontPage
+* Added three new buttons to the Product GUI. 
+
+
+
+
 
 
 
